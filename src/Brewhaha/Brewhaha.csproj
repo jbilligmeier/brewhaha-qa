@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <!-- The build number is baked in at publish: dotnet publish -p:AppBuild=3.14.1 -->
+  <PropertyGroup>
+    <AppBuild Condition="'$(AppBuild)' == ''">3.14.0</AppBuild>
+  </PropertyGroup>
+  <ItemGroup>
+    <AssemblyMetadata Include="AppBuild" Value="$(AppBuild)" />
+    <ProjectReference Include="..\Sim.Common\Sim.Common.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Drawing.Common" Version="10.0.15" />
+  </ItemGroup>
+</Project>

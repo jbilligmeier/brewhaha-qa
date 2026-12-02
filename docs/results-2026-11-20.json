@@ -1,0 +1,304 @@
+{
+ "started": "2026-11-20 15:44:33",
+ "customer": "Acme",
+ "fast": [
+  {
+   "seconds": 30.75,
+   "steps": [
+    {
+     "step": "restore from golden store",
+     "seconds": 27.5
+    },
+    {
+     "step": "create scoped login",
+     "seconds": 0.02
+    },
+    {
+     "step": "update companies",
+     "seconds": 0.03
+    },
+    {
+     "step": "write brewhaha.ini",
+     "seconds": 0
+    },
+    {
+     "step": "take snapshots",
+     "seconds": 0.24
+    },
+    {
+     "step": "start app and wait for /health",
+     "seconds": 2.94
+    }
+   ]
+  },
+  {
+   "seconds": 29.88,
+   "steps": [
+    {
+     "step": "restore from golden store",
+     "seconds": 27.43
+    },
+    {
+     "step": "create scoped login",
+     "seconds": 0.02
+    },
+    {
+     "step": "update companies",
+     "seconds": 0.02
+    },
+    {
+     "step": "write brewhaha.ini",
+     "seconds": 0
+    },
+    {
+     "step": "take snapshots",
+     "seconds": 0.26
+    },
+    {
+     "step": "start app and wait for /health",
+     "seconds": 2.14
+    }
+   ]
+  },
+  {
+   "seconds": 46.58,
+   "steps": [
+    {
+     "step": "restore from golden store",
+     "seconds": 40.98
+    },
+    {
+     "step": "create scoped login",
+     "seconds": 0.2
+    },
+    {
+     "step": "update companies",
+     "seconds": 0.23
+    },
+    {
+     "step": "write brewhaha.ini",
+     "seconds": 0
+    },
+    {
+     "step": "take snapshots",
+     "seconds": 3.02
+    },
+    {
+     "step": "start app and wait for /health",
+     "seconds": 2.14
+    }
+   ]
+  },
+  {
+   "seconds": 31.55,
+   "steps": [
+    {
+     "step": "restore from golden store",
+     "seconds": 29.11
+    },
+    {
+     "step": "create scoped login",
+     "seconds": 0.02
+    },
+    {
+     "step": "update companies",
+     "seconds": 0.03
+    },
+    {
+     "step": "write brewhaha.ini",
+     "seconds": 0
+    },
+    {
+     "step": "take snapshots",
+     "seconds": 0.23
+    },
+    {
+     "step": "start app and wait for /health",
+     "seconds": 2.15
+    }
+   ]
+  },
+  {
+   "seconds": 29.73,
+   "steps": [
+    {
+     "step": "restore from golden store",
+     "seconds": 27.29
+    },
+    {
+     "step": "create scoped login",
+     "seconds": 0.02
+    },
+    {
+     "step": "update companies",
+     "seconds": 0.02
+    },
+    {
+     "step": "write brewhaha.ini",
+     "seconds": 0
+    },
+    {
+     "step": "take snapshots",
+     "seconds": 0.23
+    },
+    {
+     "step": "start app and wait for /health",
+     "seconds": 2.15
+    }
+   ]
+  }
+ ],
+ "baseline": {
+  "3.14.0": {
+   "seconds": 84.27,
+   "steps": [
+    {
+     "step": "backup on sim-source",
+     "seconds": 19.37
+    },
+    {
+     "step": "copy backups to host",
+     "seconds": 9.5
+    },
+    {
+     "step": "restore",
+     "seconds": 42.33
+    },
+    {
+     "step": "copy test system folder",
+     "seconds": 8.76
+    },
+    {
+     "step": "create scoped login",
+     "seconds": 0.02
+    },
+    {
+     "step": "update companies",
+     "seconds": 0.03
+    },
+    {
+     "step": "take snapshots",
+     "seconds": 0.28
+    },
+    {
+     "step": "start app and wait for /health",
+     "seconds": 3.95
+    }
+   ]
+  },
+  "3.14.1": {
+   "seconds": 105.16,
+   "steps": [
+    {
+     "step": "backup on sim-source",
+     "seconds": 24.25
+    },
+    {
+     "step": "copy backups to host",
+     "seconds": 9.49
+    },
+    {
+     "step": "restore",
+     "seconds": 54.49
+    },
+    {
+     "step": "copy test system folder",
+     "seconds": 6.12
+    },
+    {
+     "step": "create scoped login",
+     "seconds": 0.02
+    },
+    {
+     "step": "update companies",
+     "seconds": 0.03
+    },
+    {
+     "step": "copy build 3.14.1 from share",
+     "seconds": 5.95
+    },
+    {
+     "step": "FakeUpdater 3.14.0 -> 3.14.1",
+     "seconds": 2.1
+    },
+    {
+     "step": "take snapshots",
+     "seconds": 0.28
+    },
+    {
+     "step": "start app and wait for /health",
+     "seconds": 2.42
+    }
+   ]
+  }
+ },
+ "versions": {
+  "010_seconds": 30.9,
+  "011_seconds": 54.73,
+  "010_has_fixed_label": false,
+  "011_has_fixed_label": true,
+  "updater_in_011_steps": false
+ },
+ "concurrent": {
+  "titles": {
+   "a10": "Acme Coatings",
+   "a11": "Acme Coatings",
+   "other": "Birch Foods"
+  },
+  "mark_only_in_its_env": true,
+  "cross_env_blocked": true,
+  "cross_env_error": "An error occurred invoking 'run_sql': The server principal \"env_eda69b5\" is not able to access the database \"Birch_ef557d6\" under the current security context.",
+  "source_blocked": true,
+  "source_error": "An error occurred invoking 'run_sql': SQL Server blocked access to STATEMENT 'OpenRowset/OpenDatasource' of component 'Ad Hoc Distributed Queries' because this component is turned off as part of the security configuration for this server. A system administrator can enable the use of 'Ad Hoc Distribu",
+  "listed": 6
+ },
+ "tax": {
+  "acme_tx_discounted_010": {
+   "subtotal": "242.50",
+   "discount": "24.25",
+   "taxable": "282.50",
+   "tax": "23.31",
+   "total": "281.56"
+  },
+  "acme_tx_discounted_011": {
+   "subtotal": "242.50",
+   "discount": "24.25",
+   "taxable": "258.25",
+   "tax": "21.31",
+   "total": "279.56"
+  },
+  "acme_tx_no_discount_010": {
+   "subtotal": "242.50",
+   "discount": "0.00",
+   "taxable": "282.50",
+   "tax": "23.31",
+   "total": "305.81"
+  },
+  "acme_tx_no_discount_011": {
+   "subtotal": "242.50",
+   "discount": "0.00",
+   "taxable": "282.50",
+   "tax": "23.31",
+   "total": "305.81"
+  },
+  "birch_az_discounted_010": {
+   "subtotal": "200.50",
+   "discount": "20.05",
+   "taxable": "180.45",
+   "tax": "10.11",
+   "total": "230.56"
+  },
+  "bug_on_010": true,
+  "no_discount_agrees": true
+ },
+ "reset": {
+  "seconds": 6.7,
+  "mark_gone": true
+ },
+ "mismatch": {
+  "failed": true,
+  "message": "An error occurred invoking 'create_environment': Couldn't create the environment: Brewhaha stopped during startup. App log: 2026-11-20T20:53:29.1750741Z VERSION MISMATCH: this is Brewhaha build 3.14.0 but system database AcmeSystem_e5a448c is at build 3.14.1. Run build 3.14.1, or run FakeUpdater on the databases first. (steps done: restore from golden store 27.28s, create scoped login 0.02s, update companies 0.03s, write brewhaha.ini 0s, take snapshots 0.23s, start app and wait for /hea"
+ },
+ "left_after_cleanup": 0,
+ "finished": "2026-11-20 15:53:49"
+}

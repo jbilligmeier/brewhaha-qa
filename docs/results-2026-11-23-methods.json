@@ -1,0 +1,395 @@
+{
+ "customer": "Acme",
+ "build": "3.14.1",
+ "started": "2026-11-23 13:28:06",
+ "methods": {
+  "fast": {
+   "runs": [
+    {
+     "seconds": 30.17,
+     "steps": [
+      {
+       "step": "restore from golden store",
+       "seconds": 27.31
+      },
+      {
+       "step": "create scoped login",
+       "seconds": 0.02
+      },
+      {
+       "step": "update companies",
+       "seconds": 0.03
+      },
+      {
+       "step": "write brewhaha.ini",
+       "seconds": 0
+      },
+      {
+       "step": "take snapshots",
+       "seconds": 0.24
+      },
+      {
+       "step": "start app and wait for /health",
+       "seconds": 2.54
+      }
+     ],
+     "works": true,
+     "staged_then_reset": true,
+     "reset_seconds": 6.81
+    },
+    {
+     "seconds": 29.62,
+     "steps": [
+      {
+       "step": "restore from golden store",
+       "seconds": 27.16
+      },
+      {
+       "step": "create scoped login",
+       "seconds": 0.02
+      },
+      {
+       "step": "update companies",
+       "seconds": 0.03
+      },
+      {
+       "step": "write brewhaha.ini",
+       "seconds": 0
+      },
+      {
+       "step": "take snapshots",
+       "seconds": 0.22
+      },
+      {
+       "step": "start app and wait for /health",
+       "seconds": 2.16
+      }
+     ],
+     "works": true,
+     "staged_then_reset": true,
+     "reset_seconds": 6.69
+    },
+    {
+     "seconds": 29.51,
+     "steps": [
+      {
+       "step": "restore from golden store",
+       "seconds": 27.09
+      },
+      {
+       "step": "create scoped login",
+       "seconds": 0.02
+      },
+      {
+       "step": "update companies",
+       "seconds": 0.03
+      },
+      {
+       "step": "write brewhaha.ini",
+       "seconds": 0
+      },
+      {
+       "step": "take snapshots",
+       "seconds": 0.2
+      },
+      {
+       "step": "start app and wait for /health",
+       "seconds": 2.16
+      }
+     ],
+     "works": true,
+     "staged_then_reset": true,
+     "reset_seconds": 6.6
+    }
+   ],
+   "median": 29.62,
+   "min": 29.51,
+   "max": 30.17
+  },
+  "attach": {
+   "runs": [
+    {
+     "seconds": 35.75,
+     "steps": [
+      {
+       "step": "copy database files",
+       "seconds": 22.11
+      },
+      {
+       "step": "attach databases",
+       "seconds": 5.04
+      },
+      {
+       "step": "create scoped login",
+       "seconds": 0.03
+      },
+      {
+       "step": "update companies",
+       "seconds": 0.04
+      },
+      {
+       "step": "write brewhaha.ini",
+       "seconds": 0
+      },
+      {
+       "step": "take snapshots",
+       "seconds": 0.22
+      },
+      {
+       "step": "start app and wait for /health",
+       "seconds": 8.29
+      }
+     ],
+     "works": true,
+     "staged_then_reset": true,
+     "reset_seconds": 6.65
+    },
+    {
+     "seconds": 34.4,
+     "steps": [
+      {
+       "step": "copy database files",
+       "seconds": 21.68
+      },
+      {
+       "step": "attach databases",
+       "seconds": 5.59
+      },
+      {
+       "step": "create scoped login",
+       "seconds": 0.02
+      },
+      {
+       "step": "update companies",
+       "seconds": 0.04
+      },
+      {
+       "step": "write brewhaha.ini",
+       "seconds": 0
+      },
+      {
+       "step": "take snapshots",
+       "seconds": 0.23
+      },
+      {
+       "step": "start app and wait for /health",
+       "seconds": 6.82
+      }
+     ],
+     "works": true,
+     "staged_then_reset": true,
+     "reset_seconds": 6.67
+    },
+    {
+     "seconds": 36.25,
+     "steps": [
+      {
+       "step": "copy database files",
+       "seconds": 21.92
+      },
+      {
+       "step": "attach databases",
+       "seconds": 5.19
+      },
+      {
+       "step": "create scoped login",
+       "seconds": 0.03
+      },
+      {
+       "step": "update companies",
+       "seconds": 0.04
+      },
+      {
+       "step": "write brewhaha.ini",
+       "seconds": 0
+      },
+      {
+       "step": "take snapshots",
+       "seconds": 0.22
+      },
+      {
+       "step": "start app and wait for /health",
+       "seconds": 8.84
+      }
+     ],
+     "works": true,
+     "staged_then_reset": true,
+     "reset_seconds": 6.75
+    }
+   ],
+   "median": 35.75,
+   "min": 34.4,
+   "max": 36.25
+  },
+  "clone": {
+   "runs": [
+    {
+     "seconds": 2.85,
+     "steps": [
+      {
+       "step": "clone database files",
+       "seconds": 0.01
+      },
+      {
+       "step": "attach databases",
+       "seconds": 0.31
+      },
+      {
+       "step": "create scoped login",
+       "seconds": 0.03
+      },
+      {
+       "step": "update companies",
+       "seconds": 0.05
+      },
+      {
+       "step": "write brewhaha.ini",
+       "seconds": 0
+      },
+      {
+       "step": "take snapshots",
+       "seconds": 0.29
+      },
+      {
+       "step": "start app and wait for /health",
+       "seconds": 2.14
+      }
+     ],
+     "works": true,
+     "staged_then_reset": true,
+     "reset_seconds": 6.75
+    },
+    {
+     "seconds": 2.83,
+     "steps": [
+      {
+       "step": "clone database files",
+       "seconds": 0.01
+      },
+      {
+       "step": "attach databases",
+       "seconds": 0.3
+      },
+      {
+       "step": "create scoped login",
+       "seconds": 0.02
+      },
+      {
+       "step": "update companies",
+       "seconds": 0.04
+      },
+      {
+       "step": "write brewhaha.ini",
+       "seconds": 0
+      },
+      {
+       "step": "take snapshots",
+       "seconds": 0.3
+      },
+      {
+       "step": "start app and wait for /health",
+       "seconds": 2.14
+      }
+     ],
+     "works": true,
+     "staged_then_reset": true,
+     "reset_seconds": 6.77
+    },
+    {
+     "seconds": 2.83,
+     "steps": [
+      {
+       "step": "clone database files",
+       "seconds": 0.01
+      },
+      {
+       "step": "attach databases",
+       "seconds": 0.3
+      },
+      {
+       "step": "create scoped login",
+       "seconds": 0.03
+      },
+      {
+       "step": "update companies",
+       "seconds": 0.04
+      },
+      {
+       "step": "write brewhaha.ini",
+       "seconds": 0
+      },
+      {
+       "step": "take snapshots",
+       "seconds": 0.29
+      },
+      {
+       "step": "start app and wait for /health",
+       "seconds": 2.16
+      }
+     ],
+     "works": true,
+     "staged_then_reset": true,
+     "reset_seconds": 6.77
+    }
+   ],
+   "median": 2.83,
+   "min": 2.83,
+   "max": 2.85
+  },
+  "baseline": {
+   "runs": [
+    {
+     "seconds": 91.51,
+     "steps": [
+      {
+       "step": "backup on sim-source",
+       "seconds": 19.62
+      },
+      {
+       "step": "copy backups to host",
+       "seconds": 9.66
+      },
+      {
+       "step": "restore",
+       "seconds": 40.71
+      },
+      {
+       "step": "copy test system folder",
+       "seconds": 9.74
+      },
+      {
+       "step": "create scoped login",
+       "seconds": 0.02
+      },
+      {
+       "step": "update companies",
+       "seconds": 0.03
+      },
+      {
+       "step": "copy build 3.14.1 from share",
+       "seconds": 6.61
+      },
+      {
+       "step": "FakeUpdater 3.14.0 -> 3.14.1",
+       "seconds": 2.33
+      },
+      {
+       "step": "take snapshots",
+       "seconds": 0.23
+      },
+      {
+       "step": "start app and wait for /health",
+       "seconds": 2.51
+      }
+     ],
+     "works": true,
+     "staged_then_reset": true,
+     "reset_seconds": 6.61
+    }
+   ],
+   "median": 91.51,
+   "min": 91.51,
+   "max": 91.51
+  }
+ }
+}

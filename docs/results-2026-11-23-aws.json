@@ -1,0 +1,261 @@
+{
+ "started": "2026-11-23 15:57:35",
+ "customer": "Acme",
+ "fast": [
+  {
+   "seconds": 25.23,
+   "steps": [
+    {
+     "step": "download from S3 (2.2 GB)",
+     "seconds": 3.76
+    },
+    {
+     "step": "clone database files",
+     "seconds": 12
+    },
+    {
+     "step": "attach databases",
+     "seconds": 0.17
+    },
+    {
+     "step": "create scoped login",
+     "seconds": 0.01
+    },
+    {
+     "step": "update companies",
+     "seconds": 0.01
+    },
+    {
+     "step": "write brewhaha.ini",
+     "seconds": 0
+    },
+    {
+     "step": "take snapshots",
+     "seconds": 0.19
+    },
+    {
+     "step": "start app and wait for /health",
+     "seconds": 2.28
+    }
+   ]
+  },
+  {
+   "seconds": 2.57,
+   "steps": [
+    {
+     "step": "files already cached",
+     "seconds": 0.01
+    },
+    {
+     "step": "clone database files",
+     "seconds": 0.02
+    },
+    {
+     "step": "attach databases",
+     "seconds": 0.18
+    },
+    {
+     "step": "create scoped login",
+     "seconds": 0.01
+    },
+    {
+     "step": "update companies",
+     "seconds": 0.01
+    },
+    {
+     "step": "write brewhaha.ini",
+     "seconds": 0
+    },
+    {
+     "step": "take snapshots",
+     "seconds": 0.19
+    },
+    {
+     "step": "start app and wait for /health",
+     "seconds": 2.15
+    }
+   ]
+  },
+  {
+   "seconds": 2.57,
+   "steps": [
+    {
+     "step": "files already cached",
+     "seconds": 0.02
+    },
+    {
+     "step": "clone database files",
+     "seconds": 0.02
+    },
+    {
+     "step": "attach databases",
+     "seconds": 0.15
+    },
+    {
+     "step": "create scoped login",
+     "seconds": 0.01
+    },
+    {
+     "step": "update companies",
+     "seconds": 0.01
+    },
+    {
+     "step": "write brewhaha.ini",
+     "seconds": 0
+    },
+    {
+     "step": "take snapshots",
+     "seconds": 0.2
+    },
+    {
+     "step": "start app and wait for /health",
+     "seconds": 2.16
+    }
+   ]
+  },
+  {
+   "seconds": 2.58,
+   "steps": [
+    {
+     "step": "files already cached",
+     "seconds": 0.01
+    },
+    {
+     "step": "clone database files",
+     "seconds": 0.02
+    },
+    {
+     "step": "attach databases",
+     "seconds": 0.17
+    },
+    {
+     "step": "create scoped login",
+     "seconds": 0.01
+    },
+    {
+     "step": "update companies",
+     "seconds": 0.01
+    },
+    {
+     "step": "write brewhaha.ini",
+     "seconds": 0
+    },
+    {
+     "step": "take snapshots",
+     "seconds": 0.19
+    },
+    {
+     "step": "start app and wait for /health",
+     "seconds": 2.16
+    }
+   ]
+  },
+  {
+   "seconds": 2.56,
+   "steps": [
+    {
+     "step": "files already cached",
+     "seconds": 0.01
+    },
+    {
+     "step": "clone database files",
+     "seconds": 0.02
+    },
+    {
+     "step": "attach databases",
+     "seconds": 0.17
+    },
+    {
+     "step": "create scoped login",
+     "seconds": 0.01
+    },
+    {
+     "step": "update companies",
+     "seconds": 0.01
+    },
+    {
+     "step": "write brewhaha.ini",
+     "seconds": 0
+    },
+    {
+     "step": "take snapshots",
+     "seconds": 0.18
+    },
+    {
+     "step": "start app and wait for /health",
+     "seconds": 2.16
+    }
+   ]
+  }
+ ],
+ "baseline": {},
+ "versions": {
+  "010_seconds": 2.55,
+  "011_seconds": 2.9,
+  "010_has_fixed_label": false,
+  "011_has_fixed_label": true,
+  "updater_in_011_steps": false
+ },
+ "concurrent": {
+  "titles": {
+   "a10": "Acme Coatings",
+   "a11": "Acme Coatings",
+   "other": "Birch Foods"
+  },
+  "mark_only_in_its_env": true,
+  "cross_env_blocked": true,
+  "cross_env_error": "An error occurred invoking 'run_sql': The server principal \"env_e8e3c16\" is not able to access the database \"Birch_eece441\" under the current security context.",
+  "source_blocked": true,
+  "source_error": "An error occurred invoking 'run_sql': SQL Server blocked access to STATEMENT 'OpenRowset/OpenDatasource' of component 'Ad Hoc Distributed Queries' because this component is turned off as part of the security configuration for this server. A system administrator can enable the use of 'Ad Hoc Distribu",
+  "listed": 3
+ },
+ "tax": {
+  "acme_tx_discounted_010": {
+   "subtotal": "242.50",
+   "discount": "24.25",
+   "taxable": "282.50",
+   "tax": "23.31",
+   "total": "281.56"
+  },
+  "acme_tx_discounted_011": {
+   "subtotal": "242.50",
+   "discount": "24.25",
+   "taxable": "258.25",
+   "tax": "21.31",
+   "total": "279.56"
+  },
+  "acme_tx_no_discount_010": {
+   "subtotal": "242.50",
+   "discount": "0.00",
+   "taxable": "282.50",
+   "tax": "23.31",
+   "total": "305.81"
+  },
+  "acme_tx_no_discount_011": {
+   "subtotal": "242.50",
+   "discount": "0.00",
+   "taxable": "282.50",
+   "tax": "23.31",
+   "total": "305.81"
+  },
+  "birch_az_discounted_010": {
+   "subtotal": "200.50",
+   "discount": "20.05",
+   "taxable": "180.45",
+   "tax": "10.11",
+   "total": "230.56"
+  },
+  "bug_on_010": true,
+  "no_discount_agrees": true
+ },
+ "reset": {
+  "seconds": 7,
+  "mark_gone": true
+ },
+ "mismatch": {
+  "failed": true,
+  "message": "An error occurred invoking 'create_environment': Couldn't create the environment: Brewhaha stopped during startup. App log: 2026-11-23T20:59:06.4680403Z VERSION MISMATCH: this is Brewhaha build 3.14.0 but system database AcmeSystem_e407e12 is at build 3.14.1. Run build 3.14.1, or run FakeUpdater on the databases first. (steps done: files already cached 0.01s, clone database files 0s, attach databases 0.39s, create scoped login 0.03s, update companies 0.01s, write brewhaha.ini 0s, take s"
+ },
+ "left_after_cleanup": 0,
+ "finished": "2026-11-23 15:59:20"
+}

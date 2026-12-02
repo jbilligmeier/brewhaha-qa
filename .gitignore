@@ -1,0 +1,12 @@
+bin/
+obj/
+out/
+*.user
+.vs/
+TestResults/
+.terraform/
+*.tfstate*
+*.tfvars
+__pycache__/
+infra/aws/settings.sh
+docs/private/

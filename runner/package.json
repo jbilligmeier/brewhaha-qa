@@ -1,0 +1,11 @@
+{
+  "name": "ticket-runner",
+  "private": true,
+  "type": "module",
+  "description": "Runs a QA ticket with a Claude agent against envorch environments and keeps the evidence.",
+  "scripts": { "start": "node src/server.js" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.7.0",
+    "playwright": "1.65.0"
+  }
+}

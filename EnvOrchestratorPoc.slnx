@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/seed/">
+    <Project Path="seed/Seeder/Seeder.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Brewhaha/Brewhaha.csproj" />
+    <Project Path="src/FakeUpdater/FakeUpdater.csproj" />
+    <Project Path="src/Orchestrator/Orchestrator.csproj" />
+    <Project Path="src/Sim.Common/Sim.Common.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Poc.Tests/Poc.Tests.csproj" />
+  </Folder>
+</Solution>
